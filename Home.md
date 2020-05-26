@@ -20,3 +20,14 @@ public class TodoContext : DbContext
         public DbSet<Item> Items { get; set; }
     }
 ```
+
+## Startup.cs
+```
+public void ConfigureServices(IServiceCollection services)
+        {
+            services.AddDbContext<TodoContext>(options =>
+                options.UseInMemoryDatabase("db")
+                ) ;
+            services.AddControllers();
+        }
+```

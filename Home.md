@@ -1,6 +1,6 @@
 # Working with Entity Framework Core
 
-
+### Item.cs
 ```
 public class Item
     { 
@@ -9,7 +9,7 @@ public class Item
         public bool IsComplete { get; set; }
     }
 ```
-
+### TodoContext.cs
 ```
 public class TodoContext : DbContext
     {
@@ -21,7 +21,7 @@ public class TodoContext : DbContext
     }
 ```
 
-## Startup.cs
+### Startup.cs
 ```
 public void ConfigureServices(IServiceCollection services)
         {
